@@ -1,0 +1,48 @@
+@prefix :      <http://example.org/supply#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+
+# ----- Classes -----
+:Product        a owl:Class .
+:Plant          a owl:Class .
+:Storage        a owl:Class .
+:Company        a owl:Class .
+:Country        a owl:Class .
+:Port           a owl:Class .
+:Shipment       a owl:Class .
+:Commodity      a owl:Class .
+
+# ----- Object properties -----
+:manufacturedAt a owl:ObjectProperty ; rdfs:domain :Product ; rdfs:range :Plant .
+:storedAt       a owl:ObjectProperty ; rdfs:domain :Product ; rdfs:range :Storage .
+
+:locatedIn      a owl:ObjectProperty .         # Company -> Country ; Port -> Country
+:hasPort        a owl:ObjectProperty ; rdfs:domain :Country ; rdfs:range :Port .
+
+# Shipment topology
+:originPort     a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Port .
+:destPort       a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Port .
+:originCountry  a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Country .
+:destCountry    a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Country .
+:shipper        a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Company .
+:consignee      a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Company .
+:carries        a owl:ObjectProperty ; rdfs:domain :Shipment ; rdfs:range :Commodity .
+
+# ----- Data properties -----
+:productId      a owl:DatatypeProperty ; rdfs:domain :Product ; rdfs:range xsd:string .
+:productGroup   a owl:DatatypeProperty ; rdfs:domain :Product ; rdfs:range xsd:string .
+:productSubgroup a owl:DatatypeProperty ; rdfs:domain :Product ; rdfs:range xsd:string .
+
+:shipmentId     a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:string .
+:shipmentDate   a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:date .
+:hs6            a owl:DatatypeProperty ; rdfs:domain :Commodity ; rdfs:range xsd:string .
+:mode           a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:string .
+:incoterm       a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:string .
+:netWeightKg    a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:decimal .
+:declaredValueUsd a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:decimal .
+:units          a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:integer .
+:productKeywords a owl:DatatypeProperty ; rdfs:domain :Shipment ; rdfs:range xsd:string .
+
+# Labels (optional)
+rdfs:label      a owl:AnnotationProperty .

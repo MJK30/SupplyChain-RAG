@@ -1,0 +1,1588 @@
+@prefix : <http://example.org/supply#> .
+@prefix ns1: <http://SupplyAgent.org/supply#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:BEV_COL_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_CHI_2,
+        ns1:Plant_DHA_1,
+        ns1:Plant_RAN_7 ;
+    ns1:productGroup "Beverages" ;
+    ns1:productId "BEV-COL-02" ;
+    ns1:productSubgroup "Cola" ;
+    ns1:storedAt ns1:Storage_01,
+        ns1:Storage_02 .
+
+ns1:BEV_COL_03 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_CHI_2,
+        ns1:Plant_DHA_1,
+        ns1:Plant_RAJ_5 ;
+    ns1:productGroup "Beverages" ;
+    ns1:productId "BEV-COL-03" ;
+    ns1:productSubgroup "Cola" ;
+    ns1:storedAt ns1:Storage_03,
+        ns1:Storage_04,
+        ns1:Storage_07,
+        ns1:Storage_10 .
+
+ns1:BEV_JUI_01 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_DHA_1,
+        ns1:Plant_KHU_3,
+        ns1:Plant_SYL_4 ;
+    ns1:productGroup "Beverages" ;
+    ns1:productId "BEV-JUI-01" ;
+    ns1:productSubgroup "Juice" ;
+    ns1:storedAt ns1:Storage_05,
+        ns1:Storage_06,
+        ns1:Storage_07,
+        ns1:Storage_09 .
+
+ns1:BEV_JUI_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_KHU_3 ;
+    ns1:productGroup "Beverages" ;
+    ns1:productId "BEV-JUI-02" ;
+    ns1:productSubgroup "Juice" ;
+    ns1:storedAt ns1:Storage_03 .
+
+ns1:BEV_JUI_03 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_KHU_3,
+        ns1:Plant_SYL_4 ;
+    ns1:productGroup "Beverages" ;
+    ns1:productId "BEV-JUI-03" ;
+    ns1:productSubgroup "Juice" ;
+    ns1:storedAt ns1:Storage_06,
+        ns1:Storage_07 .
+
+ns1:HOU_DET_01 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_KHU_3 ;
+    ns1:productGroup "Household" ;
+    ns1:productId "HOU-DET-01" ;
+    ns1:productSubgroup "Detergent" ;
+    ns1:storedAt ns1:Storage_01 .
+
+ns1:HOU_DET_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_DHA_1,
+        ns1:Plant_KHU_3 ;
+    ns1:productGroup "Household" ;
+    ns1:productId "HOU-DET-02" ;
+    ns1:productSubgroup "Detergent" ;
+    ns1:storedAt ns1:Storage_01,
+        ns1:Storage_09 .
+
+ns1:PER_SHA_01 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_DHA_1,
+        ns1:Plant_SYL_4 ;
+    ns1:productGroup "PersonalCare" ;
+    ns1:productId "PER-SHA-01" ;
+    ns1:productSubgroup "Shampoo" ;
+    ns1:storedAt ns1:Storage_08,
+        ns1:Storage_09,
+        ns1:Storage_10 .
+
+ns1:PER_SHA_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_CHI_2,
+        ns1:Plant_RAJ_5 ;
+    ns1:productGroup "PersonalCare" ;
+    ns1:productId "PER-SHA-02" ;
+    ns1:productSubgroup "Shampoo" ;
+    ns1:storedAt ns1:Storage_02,
+        ns1:Storage_07,
+        ns1:Storage_08 .
+
+ns1:PER_SHA_03 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_RAJ_5 ;
+    ns1:productGroup "PersonalCare" ;
+    ns1:productId "PER-SHA-03" ;
+    ns1:productSubgroup "Shampoo" ;
+    ns1:storedAt ns1:Storage_02,
+        ns1:Storage_05,
+        ns1:Storage_06 .
+
+ns1:PER_SOA_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_SYL_4 ;
+    ns1:productGroup "PersonalCare" ;
+    ns1:productId "PER-SOA-02" ;
+    ns1:productSubgroup "Soap" ;
+    ns1:storedAt ns1:Storage_02 .
+
+ns1:PER_SOA_03 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_KHU_3,
+        ns1:Plant_RAN_7 ;
+    ns1:productGroup "PersonalCare" ;
+    ns1:productId "PER-SOA-03" ;
+    ns1:productSubgroup "Soap" ;
+    ns1:storedAt ns1:Storage_01,
+        ns1:Storage_04,
+        ns1:Storage_10 .
+
+ns1:SHP_0001 a ns1:Shipment ;
+    ns1:carries ns1:HS6_484828 ;
+    ns1:consignee ns1:Company_020 ;
+    ns1:declaredValueUsd 2393.96 ;
+    ns1:destCountry ns1:Mexico ;
+    ns1:destPort ns1:Manzanillo ;
+    ns1:incoterm "EXW" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 436.32 ;
+    ns1:originCountry ns1:Japan ;
+    ns1:originPort ns1:Yokohama ;
+    ns1:productKeywords "Snack pellets" ;
+    ns1:shipmentDate "2025-09-16"^^xsd:date ;
+    ns1:shipmentId "SHP-0001" ;
+    ns1:shipper ns1:Company_008 ;
+    ns1:units 311 .
+
+ns1:SHP_0002 a ns1:Shipment ;
+    ns1:carries ns1:HS6_248095 ;
+    ns1:consignee ns1:Company_040 ;
+    ns1:declaredValueUsd 3541.45 ;
+    ns1:destCountry ns1:Vietnam ;
+    ns1:destPort ns1:Haiphong ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 562.81 ;
+    ns1:originCountry ns1:Poland ;
+    ns1:originPort ns1:Gdynia ;
+    ns1:productKeywords "Printed materials" ;
+    ns1:shipmentDate "2025-06-15"^^xsd:date ;
+    ns1:shipmentId "SHP-0002" ;
+    ns1:shipper ns1:Company_033 ;
+    ns1:units 147 .
+
+ns1:SHP_0003 a ns1:Shipment ;
+    ns1:carries ns1:HS6_331171 ;
+    ns1:consignee ns1:Company_054 ;
+    ns1:declaredValueUsd 2778.49 ;
+    ns1:destCountry ns1:Turkey ;
+    ns1:destPort ns1:Istanbul ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 675.41 ;
+    ns1:originCountry ns1:Indonesia ;
+    ns1:originPort ns1:Jakarta ;
+    ns1:productKeywords "Flavoring agents" ;
+    ns1:shipmentDate "2025-08-24"^^xsd:date ;
+    ns1:shipmentId "SHP-0003" ;
+    ns1:shipper ns1:Company_057 ;
+    ns1:units 144 .
+
+ns1:SHP_0004 a ns1:Shipment ;
+    ns1:carries ns1:HS6_243465 ;
+    ns1:consignee ns1:Company_011 ;
+    ns1:declaredValueUsd 1987.07 ;
+    ns1:destCountry ns1:Italy ;
+    ns1:destPort ns1:Genoa ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 522.13 ;
+    ns1:originCountry ns1:Bangladesh ;
+    ns1:originPort ns1:Mongla ;
+    ns1:productKeywords "Paper cartons" ;
+    ns1:shipmentDate "2025-07-28"^^xsd:date ;
+    ns1:shipmentId "SHP-0004" ;
+    ns1:shipper ns1:Company_036 ;
+    ns1:units 193 .
+
+ns1:SHP_0005 a ns1:Shipment ;
+    ns1:carries ns1:HS6_333010 ;
+    ns1:consignee ns1:Company_015 ;
+    ns1:declaredValueUsd 10098.21 ;
+    ns1:destCountry ns1:UAE ;
+    ns1:destPort ns1:Jebel_Ali ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 870.49 ;
+    ns1:originCountry ns1:Germany ;
+    ns1:originPort ns1:Hamburg ;
+    ns1:productKeywords "PET bottles" ;
+    ns1:shipmentDate "2025-09-24"^^xsd:date ;
+    ns1:shipmentId "SHP-0005" ;
+    ns1:shipper ns1:Company_016 ;
+    ns1:units 486 .
+
+ns1:SHP_0006 a ns1:Shipment ;
+    ns1:carries ns1:HS6_347382 ;
+    ns1:consignee ns1:Company_022 ;
+    ns1:declaredValueUsd 1009.39 ;
+    ns1:destCountry ns1:Italy ;
+    ns1:destPort ns1:Trieste ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 469.67 ;
+    ns1:originCountry ns1:Germany ;
+    ns1:originPort ns1:Hamburg ;
+    ns1:productKeywords "Flavoring agents" ;
+    ns1:shipmentDate "2025-09-09"^^xsd:date ;
+    ns1:shipmentId "SHP-0006" ;
+    ns1:shipper ns1:Company_056 ;
+    ns1:units 156 .
+
+ns1:SHP_0007 a ns1:Shipment ;
+    ns1:carries ns1:HS6_215667 ;
+    ns1:consignee ns1:Company_027 ;
+    ns1:declaredValueUsd 1914.71 ;
+    ns1:destCountry ns1:United_States ;
+    ns1:destPort ns1:New_York ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 726.54 ;
+    ns1:originCountry ns1:Poland ;
+    ns1:originPort ns1:Gdansk ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-06-08"^^xsd:date ;
+    ns1:shipmentId "SHP-0007" ;
+    ns1:shipper ns1:Company_052 ;
+    ns1:units 642 .
+
+ns1:SHP_0008 a ns1:Shipment ;
+    ns1:carries ns1:HS6_247262 ;
+    ns1:consignee ns1:Company_022 ;
+    ns1:declaredValueUsd 5813.27 ;
+    ns1:destCountry ns1:Bangladesh ;
+    ns1:destPort ns1:Chattogram ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 745.54 ;
+    ns1:originCountry ns1:United_States ;
+    ns1:originPort ns1:Los_Angeles ;
+    ns1:productKeywords "Paper cartons" ;
+    ns1:shipmentDate "2025-07-02"^^xsd:date ;
+    ns1:shipmentId "SHP-0008" ;
+    ns1:shipper ns1:Company_047 ;
+    ns1:units 234 .
+
+ns1:SHP_0009 a ns1:Shipment ;
+    ns1:carries ns1:HS6_240132 ;
+    ns1:consignee ns1:Company_053 ;
+    ns1:declaredValueUsd 2963.51 ;
+    ns1:destCountry ns1:United_States ;
+    ns1:destPort ns1:New_York ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 434.14 ;
+    ns1:originCountry ns1:Italy ;
+    ns1:originPort ns1:Genoa ;
+    ns1:productKeywords "Palm oil" ;
+    ns1:shipmentDate "2025-08-01"^^xsd:date ;
+    ns1:shipmentId "SHP-0009" ;
+    ns1:shipper ns1:Company_029 ;
+    ns1:units 166 .
+
+ns1:SHP_0010 a ns1:Shipment ;
+    ns1:carries ns1:HS6_214746 ;
+    ns1:consignee ns1:Company_026 ;
+    ns1:declaredValueUsd 1043.06 ;
+    ns1:destCountry ns1:Poland ;
+    ns1:destPort ns1:Gdansk ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 495.04 ;
+    ns1:originCountry ns1:India ;
+    ns1:originPort ns1:Mundra ;
+    ns1:productKeywords "Polyester fabric" ;
+    ns1:shipmentDate "2025-06-25"^^xsd:date ;
+    ns1:shipmentId "SHP-0010" ;
+    ns1:shipper ns1:Company_056 ;
+    ns1:units 499 .
+
+ns1:SHP_0011 a ns1:Shipment ;
+    ns1:carries ns1:HS6_090978 ;
+    ns1:consignee ns1:Company_004 ;
+    ns1:declaredValueUsd 4698.66 ;
+    ns1:destCountry ns1:Italy ;
+    ns1:destPort ns1:Trieste ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 461.95 ;
+    ns1:originCountry ns1:Spain ;
+    ns1:originPort ns1:Valencia ;
+    ns1:productKeywords "Paper cartons" ;
+    ns1:shipmentDate "2025-08-05"^^xsd:date ;
+    ns1:shipmentId "SHP-0011" ;
+    ns1:shipper ns1:Company_014 ;
+    ns1:units 298 .
+
+ns1:SHP_0012 a ns1:Shipment ;
+    ns1:carries ns1:HS6_109399 ;
+    ns1:consignee ns1:Company_012 ;
+    ns1:declaredValueUsd 3456.0 ;
+    ns1:destCountry ns1:United_States ;
+    ns1:destPort ns1:Long_Beach ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 613.19 ;
+    ns1:originCountry ns1:Germany ;
+    ns1:originPort ns1:Hamburg ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-06-11"^^xsd:date ;
+    ns1:shipmentId "SHP-0012" ;
+    ns1:shipper ns1:Company_055 ;
+    ns1:units 139 .
+
+ns1:SHP_0013 a ns1:Shipment ;
+    ns1:carries ns1:HS6_125346 ;
+    ns1:consignee ns1:Company_038 ;
+    ns1:declaredValueUsd 13488.45 ;
+    ns1:destCountry ns1:France ;
+    ns1:destPort ns1:Marseille ;
+    ns1:incoterm "EXW" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 2009.26 ;
+    ns1:originCountry ns1:Spain ;
+    ns1:originPort ns1:Barcelona ;
+    ns1:productKeywords "Printed materials" ;
+    ns1:shipmentDate "2025-07-29"^^xsd:date ;
+    ns1:shipmentId "SHP-0013" ;
+    ns1:shipper ns1:Company_043 ;
+    ns1:units 920 .
+
+ns1:SHP_0014 a ns1:Shipment ;
+    ns1:carries ns1:HS6_108384 ;
+    ns1:consignee ns1:Company_049 ;
+    ns1:declaredValueUsd 10345.57 ;
+    ns1:destCountry ns1:China ;
+    ns1:destPort ns1:Shanghai ;
+    ns1:incoterm "EXW" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 1166.7 ;
+    ns1:originCountry ns1:Germany ;
+    ns1:originPort ns1:Bremerhaven ;
+    ns1:productKeywords "Paper cartons" ;
+    ns1:shipmentDate "2025-09-21"^^xsd:date ;
+    ns1:shipmentId "SHP-0014" ;
+    ns1:shipper ns1:Company_060 ;
+    ns1:units 264 .
+
+ns1:SHP_0015 a ns1:Shipment ;
+    ns1:carries ns1:HS6_244980 ;
+    ns1:consignee ns1:Company_016 ;
+    ns1:declaredValueUsd 1113.79 ;
+    ns1:destCountry ns1:Indonesia ;
+    ns1:destPort ns1:Surabaya ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 319.41 ;
+    ns1:originCountry ns1:UAE ;
+    ns1:originPort ns1:Jebel_Ali ;
+    ns1:productKeywords "Corn starch" ;
+    ns1:shipmentDate "2025-09-29"^^xsd:date ;
+    ns1:shipmentId "SHP-0015" ;
+    ns1:shipper ns1:Company_057 ;
+    ns1:units 204 .
+
+ns1:SHP_0016 a ns1:Shipment ;
+    ns1:carries ns1:HS6_199353 ;
+    ns1:consignee ns1:Company_008 ;
+    ns1:declaredValueUsd 2651.93 ;
+    ns1:destCountry ns1:Spain ;
+    ns1:destPort ns1:Barcelona ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 384.37 ;
+    ns1:originCountry ns1:United_States ;
+    ns1:originPort ns1:Los_Angeles ;
+    ns1:productKeywords "Polyester fabric" ;
+    ns1:shipmentDate "2025-08-02"^^xsd:date ;
+    ns1:shipmentId "SHP-0016" ;
+    ns1:shipper ns1:Company_017 ;
+    ns1:units 394 .
+
+ns1:SHP_0017 a ns1:Shipment ;
+    ns1:carries ns1:HS6_090524 ;
+    ns1:consignee ns1:Company_060 ;
+    ns1:declaredValueUsd 3091.64 ;
+    ns1:destCountry ns1:United_States ;
+    ns1:destPort ns1:Long_Beach ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 370.26 ;
+    ns1:originCountry ns1:India ;
+    ns1:originPort ns1:Mundra ;
+    ns1:productKeywords "Detergent base" ;
+    ns1:shipmentDate "2025-08-10"^^xsd:date ;
+    ns1:shipmentId "SHP-0017" ;
+    ns1:shipper ns1:Company_058 ;
+    ns1:units 319 .
+
+ns1:SHP_0018 a ns1:Shipment ;
+    ns1:carries ns1:HS6_240598 ;
+    ns1:consignee ns1:Company_037 ;
+    ns1:declaredValueUsd 9145.37 ;
+    ns1:destCountry ns1:Vietnam ;
+    ns1:destPort ns1:Haiphong ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 1578.69 ;
+    ns1:originCountry ns1:China ;
+    ns1:originPort ns1:Shanghai ;
+    ns1:productKeywords "PET bottles" ;
+    ns1:shipmentDate "2025-06-17"^^xsd:date ;
+    ns1:shipmentId "SHP-0018" ;
+    ns1:shipper ns1:Company_028 ;
+    ns1:units 1375 .
+
+ns1:SHP_0019 a ns1:Shipment ;
+    ns1:carries ns1:HS6_341586 ;
+    ns1:consignee ns1:Company_025 ;
+    ns1:declaredValueUsd 4404.88 ;
+    ns1:destCountry ns1:Brazil ;
+    ns1:destPort ns1:Santos ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 981.09 ;
+    ns1:originCountry ns1:India ;
+    ns1:originPort ns1:Chennai ;
+    ns1:productKeywords "Corn starch" ;
+    ns1:shipmentDate "2025-09-19"^^xsd:date ;
+    ns1:shipmentId "SHP-0019" ;
+    ns1:shipper ns1:Company_020 ;
+    ns1:units 550 .
+
+ns1:SHP_0020 a ns1:Shipment ;
+    ns1:carries ns1:HS6_485634 ;
+    ns1:consignee ns1:Company_053 ;
+    ns1:declaredValueUsd 2512.88 ;
+    ns1:destCountry ns1:South_Korea ;
+    ns1:destPort ns1:Busan ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 622.09 ;
+    ns1:originCountry ns1:Mexico ;
+    ns1:originPort ns1:Manzanillo ;
+    ns1:productKeywords "PET bottles" ;
+    ns1:shipmentDate "2025-07-19"^^xsd:date ;
+    ns1:shipmentId "SHP-0020" ;
+    ns1:shipper ns1:Company_052 ;
+    ns1:units 1045 .
+
+ns1:SHP_0021 a ns1:Shipment ;
+    ns1:carries ns1:HS6_193303 ;
+    ns1:consignee ns1:Company_031 ;
+    ns1:declaredValueUsd 1774.46 ;
+    ns1:destCountry ns1:Poland ;
+    ns1:destPort ns1:Gdynia ;
+    ns1:incoterm "EXW" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 582.2 ;
+    ns1:originCountry ns1:Turkey ;
+    ns1:originPort ns1:Izmir ;
+    ns1:productKeywords "Paper cartons" ;
+    ns1:shipmentDate "2025-07-06"^^xsd:date ;
+    ns1:shipmentId "SHP-0021" ;
+    ns1:shipper ns1:Company_055 ;
+    ns1:units 786 .
+
+ns1:SHP_0022 a ns1:Shipment ;
+    ns1:carries ns1:HS6_091429 ;
+    ns1:consignee ns1:Company_018 ;
+    ns1:declaredValueUsd 5122.91 ;
+    ns1:destCountry ns1:Italy ;
+    ns1:destPort ns1:Trieste ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 841.99 ;
+    ns1:originCountry ns1:UAE ;
+    ns1:originPort ns1:Khalifa ;
+    ns1:productKeywords "Coffee beans" ;
+    ns1:shipmentDate "2025-06-14"^^xsd:date ;
+    ns1:shipmentId "SHP-0022" ;
+    ns1:shipper ns1:Company_050 ;
+    ns1:units 370 .
+
+ns1:SHP_0023 a ns1:Shipment ;
+    ns1:carries ns1:HS6_333406 ;
+    ns1:consignee ns1:Company_023 ;
+    ns1:declaredValueUsd 3986.74 ;
+    ns1:destCountry ns1:South_Korea ;
+    ns1:destPort ns1:Incheon ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 793.04 ;
+    ns1:originCountry ns1:Netherlands ;
+    ns1:originPort ns1:Rotterdam ;
+    ns1:productKeywords "Tea extract" ;
+    ns1:shipmentDate "2025-09-27"^^xsd:date ;
+    ns1:shipmentId "SHP-0023" ;
+    ns1:shipper ns1:Company_028 ;
+    ns1:units 178 .
+
+ns1:SHP_0024 a ns1:Shipment ;
+    ns1:carries ns1:HS6_345951 ;
+    ns1:consignee ns1:Company_048 ;
+    ns1:declaredValueUsd 1048.33 ;
+    ns1:destCountry ns1:Brazil ;
+    ns1:destPort ns1:Santos ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 463.69 ;
+    ns1:originCountry ns1:Poland ;
+    ns1:originPort ns1:Gdynia ;
+    ns1:productKeywords "Snack pellets" ;
+    ns1:shipmentDate "2025-07-10"^^xsd:date ;
+    ns1:shipmentId "SHP-0024" ;
+    ns1:shipper ns1:Company_044 ;
+    ns1:units 352 .
+
+ns1:SHP_0025 a ns1:Shipment ;
+    ns1:carries ns1:HS6_216299 ;
+    ns1:consignee ns1:Company_021 ;
+    ns1:declaredValueUsd 9497.21 ;
+    ns1:destCountry ns1:Indonesia ;
+    ns1:destPort ns1:Jakarta ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 2716.34 ;
+    ns1:originCountry ns1:Brazil ;
+    ns1:originPort ns1:Santos ;
+    ns1:productKeywords "PET bottles" ;
+    ns1:shipmentDate "2025-08-10"^^xsd:date ;
+    ns1:shipmentId "SHP-0025" ;
+    ns1:shipper ns1:Company_027 ;
+    ns1:units 884 .
+
+ns1:SHP_0026 a ns1:Shipment ;
+    ns1:carries ns1:HS6_227387 ;
+    ns1:consignee ns1:Company_019 ;
+    ns1:declaredValueUsd 2777.63 ;
+    ns1:destCountry ns1:South_Korea ;
+    ns1:destPort ns1:Incheon ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 806.68 ;
+    ns1:originCountry ns1:Poland ;
+    ns1:originPort ns1:Gdynia ;
+    ns1:productKeywords "Tea extract" ;
+    ns1:shipmentDate "2025-07-07"^^xsd:date ;
+    ns1:shipmentId "SHP-0026" ;
+    ns1:shipper ns1:Company_020 ;
+    ns1:units 369 .
+
+ns1:SHP_0027 a ns1:Shipment ;
+    ns1:carries ns1:HS6_344332 ;
+    ns1:consignee ns1:Company_041 ;
+    ns1:declaredValueUsd 1978.2 ;
+    ns1:destCountry ns1:Netherlands ;
+    ns1:destPort ns1:Rotterdam ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 757.92 ;
+    ns1:originCountry ns1:South_Africa ;
+    ns1:originPort ns1:Durban ;
+    ns1:productKeywords "Flavoring agents" ;
+    ns1:shipmentDate "2025-07-02"^^xsd:date ;
+    ns1:shipmentId "SHP-0027" ;
+    ns1:shipper ns1:Company_043 ;
+    ns1:units 178 .
+
+ns1:SHP_0028 a ns1:Shipment ;
+    ns1:carries ns1:HS6_333676 ;
+    ns1:consignee ns1:Company_056 ;
+    ns1:declaredValueUsd 8589.16 ;
+    ns1:destCountry ns1:UK ;
+    ns1:destPort ns1:London_Gateway ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 758.52 ;
+    ns1:originCountry ns1:Germany ;
+    ns1:originPort ns1:Bremerhaven ;
+    ns1:productKeywords "Detergent base" ;
+    ns1:shipmentDate "2025-08-23"^^xsd:date ;
+    ns1:shipmentId "SHP-0028" ;
+    ns1:shipper ns1:Company_040 ;
+    ns1:units 801 .
+
+ns1:SHP_0029 a ns1:Shipment ;
+    ns1:carries ns1:HS6_498708 ;
+    ns1:consignee ns1:Company_059 ;
+    ns1:declaredValueUsd 11764.17 ;
+    ns1:destCountry ns1:South_Korea ;
+    ns1:destPort ns1:Busan ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 1057.56 ;
+    ns1:originCountry ns1:United_States ;
+    ns1:originPort ns1:Los_Angeles ;
+    ns1:productKeywords "Corn starch" ;
+    ns1:shipmentDate "2025-07-29"^^xsd:date ;
+    ns1:shipmentId "SHP-0029" ;
+    ns1:shipper ns1:Company_001 ;
+    ns1:units 215 .
+
+ns1:SHP_0030 a ns1:Shipment ;
+    ns1:carries ns1:HS6_338687 ;
+    ns1:consignee ns1:Company_030 ;
+    ns1:declaredValueUsd 5262.44 ;
+    ns1:destCountry ns1:Spain ;
+    ns1:destPort ns1:Barcelona ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 525.44 ;
+    ns1:originCountry ns1:France ;
+    ns1:originPort ns1:Marseille ;
+    ns1:productKeywords "Polyester fabric" ;
+    ns1:shipmentDate "2025-07-28"^^xsd:date ;
+    ns1:shipmentId "SHP-0030" ;
+    ns1:shipper ns1:Company_052 ;
+    ns1:units 154 .
+
+ns1:SHP_0031 a ns1:Shipment ;
+    ns1:carries ns1:HS6_197143 ;
+    ns1:consignee ns1:Company_016 ;
+    ns1:declaredValueUsd 1613.48 ;
+    ns1:destCountry ns1:Italy ;
+    ns1:destPort ns1:Genoa ;
+    ns1:incoterm "EXW" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 574.74 ;
+    ns1:originCountry ns1:Bangladesh ;
+    ns1:originPort ns1:Mongla ;
+    ns1:productKeywords "Tea extract" ;
+    ns1:shipmentDate "2025-07-11"^^xsd:date ;
+    ns1:shipmentId "SHP-0031" ;
+    ns1:shipper ns1:Company_049 ;
+    ns1:units 197 .
+
+ns1:SHP_0032 a ns1:Shipment ;
+    ns1:carries ns1:HS6_483166 ;
+    ns1:consignee ns1:Company_010 ;
+    ns1:declaredValueUsd 5129.42 ;
+    ns1:destCountry ns1:Bangladesh ;
+    ns1:destPort ns1:Chattogram ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 717.86 ;
+    ns1:originCountry ns1:Vietnam ;
+    ns1:originPort ns1:Ho_Chi_Minh ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-07-30"^^xsd:date ;
+    ns1:shipmentId "SHP-0032" ;
+    ns1:shipper ns1:Company_006 ;
+    ns1:units 277 .
+
+ns1:SHP_0033 a ns1:Shipment ;
+    ns1:carries ns1:HS6_499670 ;
+    ns1:consignee ns1:Company_015 ;
+    ns1:declaredValueUsd 3449.07 ;
+    ns1:destCountry ns1:Brazil ;
+    ns1:destPort ns1:Santos ;
+    ns1:incoterm "EXW" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 590.86 ;
+    ns1:originCountry ns1:Japan ;
+    ns1:originPort ns1:Kobe ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-09-05"^^xsd:date ;
+    ns1:shipmentId "SHP-0033" ;
+    ns1:shipper ns1:Company_004 ;
+    ns1:units 347 .
+
+ns1:SHP_0034 a ns1:Shipment ;
+    ns1:carries ns1:HS6_223467 ;
+    ns1:consignee ns1:Company_059 ;
+    ns1:declaredValueUsd 2688.04 ;
+    ns1:destCountry ns1:Spain ;
+    ns1:destPort ns1:Valencia ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 552.27 ;
+    ns1:originCountry ns1:Japan ;
+    ns1:originPort ns1:Kobe ;
+    ns1:productKeywords "Snack pellets" ;
+    ns1:shipmentDate "2025-07-14"^^xsd:date ;
+    ns1:shipmentId "SHP-0034" ;
+    ns1:shipper ns1:Company_055 ;
+    ns1:units 232 .
+
+ns1:SHP_0035 a ns1:Shipment ;
+    ns1:carries ns1:HS6_338069 ;
+    ns1:consignee ns1:Company_053 ;
+    ns1:declaredValueUsd 6634.0 ;
+    ns1:destCountry ns1:Mexico ;
+    ns1:destPort ns1:Manzanillo ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 1577.62 ;
+    ns1:originCountry ns1:Brazil ;
+    ns1:originPort ns1:Paranagua ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-08-22"^^xsd:date ;
+    ns1:shipmentId "SHP-0035" ;
+    ns1:shipper ns1:Company_044 ;
+    ns1:units 734 .
+
+ns1:SHP_0036 a ns1:Shipment ;
+    ns1:carries ns1:HS6_215375 ;
+    ns1:consignee ns1:Company_057 ;
+    ns1:declaredValueUsd 2413.77 ;
+    ns1:destCountry ns1:Mexico ;
+    ns1:destPort ns1:Veracruz ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 564.39 ;
+    ns1:originCountry ns1:South_Korea ;
+    ns1:originPort ns1:Busan ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-07-06"^^xsd:date ;
+    ns1:shipmentId "SHP-0036" ;
+    ns1:shipper ns1:Company_009 ;
+    ns1:units 157 .
+
+ns1:SHP_0037 a ns1:Shipment ;
+    ns1:carries ns1:HS6_203100 ;
+    ns1:consignee ns1:Company_055 ;
+    ns1:declaredValueUsd 6493.52 ;
+    ns1:destCountry ns1:France ;
+    ns1:destPort ns1:Le_Havre ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 562.71 ;
+    ns1:originCountry ns1:Germany ;
+    ns1:originPort ns1:Hamburg ;
+    ns1:productKeywords "PET bottles" ;
+    ns1:shipmentDate "2025-09-16"^^xsd:date ;
+    ns1:shipmentId "SHP-0037" ;
+    ns1:shipper ns1:Company_017 ;
+    ns1:units 121 .
+
+ns1:SHP_0038 a ns1:Shipment ;
+    ns1:carries ns1:HS6_333745 ;
+    ns1:consignee ns1:Company_010 ;
+    ns1:declaredValueUsd 9418.47 ;
+    ns1:destCountry ns1:Vietnam ;
+    ns1:destPort ns1:Haiphong ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 1581.54 ;
+    ns1:originCountry ns1:Turkey ;
+    ns1:originPort ns1:Izmir ;
+    ns1:productKeywords "Detergent base" ;
+    ns1:shipmentDate "2025-08-17"^^xsd:date ;
+    ns1:shipmentId "SHP-0038" ;
+    ns1:shipper ns1:Company_040 ;
+    ns1:units 543 .
+
+ns1:SHP_0039 a ns1:Shipment ;
+    ns1:carries ns1:HS6_199663 ;
+    ns1:consignee ns1:Company_008 ;
+    ns1:declaredValueUsd 9410.18 ;
+    ns1:destCountry ns1:Netherlands ;
+    ns1:destPort ns1:Rotterdam ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 1590.76 ;
+    ns1:originCountry ns1:Mexico ;
+    ns1:originPort ns1:Manzanillo ;
+    ns1:productKeywords "Snack pellets" ;
+    ns1:shipmentDate "2025-08-28"^^xsd:date ;
+    ns1:shipmentId "SHP-0039" ;
+    ns1:shipper ns1:Company_046 ;
+    ns1:units 386 .
+
+ns1:SHP_0040 a ns1:Shipment ;
+    ns1:carries ns1:HS6_246518 ;
+    ns1:consignee ns1:Company_007 ;
+    ns1:declaredValueUsd 3324.75 ;
+    ns1:destCountry ns1:United_States ;
+    ns1:destPort ns1:Long_Beach ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 573.48 ;
+    ns1:originCountry ns1:Indonesia ;
+    ns1:originPort ns1:Jakarta ;
+    ns1:productKeywords "Cosmetic base" ;
+    ns1:shipmentDate "2025-09-17"^^xsd:date ;
+    ns1:shipmentId "SHP-0040" ;
+    ns1:shipper ns1:Company_016 ;
+    ns1:units 319 .
+
+ns1:SHP_0041 a ns1:Shipment ;
+    ns1:carries ns1:HS6_482628 ;
+    ns1:consignee ns1:Company_032 ;
+    ns1:declaredValueUsd 3506.75 ;
+    ns1:destCountry ns1:South_Korea ;
+    ns1:destPort ns1:Incheon ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 1090.94 ;
+    ns1:originCountry ns1:United_States ;
+    ns1:originPort ns1:Long_Beach ;
+    ns1:productKeywords "Tea extract" ;
+    ns1:shipmentDate "2025-09-12"^^xsd:date ;
+    ns1:shipmentId "SHP-0041" ;
+    ns1:shipper ns1:Company_053 ;
+    ns1:units 300 .
+
+ns1:SHP_0042 a ns1:Shipment ;
+    ns1:carries ns1:HS6_121473 ;
+    ns1:consignee ns1:Company_031 ;
+    ns1:declaredValueUsd 3438.27 ;
+    ns1:destCountry ns1:Japan ;
+    ns1:destPort ns1:Yokohama ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 604.66 ;
+    ns1:originCountry ns1:South_Korea ;
+    ns1:originPort ns1:Incheon ;
+    ns1:productKeywords "Snack pellets" ;
+    ns1:shipmentDate "2025-08-18"^^xsd:date ;
+    ns1:shipmentId "SHP-0042" ;
+    ns1:shipper ns1:Company_050 ;
+    ns1:units 651 .
+
+ns1:SHP_0043 a ns1:Shipment ;
+    ns1:carries ns1:HS6_223545 ;
+    ns1:consignee ns1:Company_022 ;
+    ns1:declaredValueUsd 4143.9 ;
+    ns1:destCountry ns1:France ;
+    ns1:destPort ns1:Le_Havre ;
+    ns1:incoterm "DDP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 1652.96 ;
+    ns1:originCountry ns1:China ;
+    ns1:originPort ns1:Ningbo ;
+    ns1:productKeywords "Polyester fabric" ;
+    ns1:shipmentDate "2025-08-29"^^xsd:date ;
+    ns1:shipmentId "SHP-0043" ;
+    ns1:shipper ns1:Company_025 ;
+    ns1:units 350 .
+
+ns1:SHP_0044 a ns1:Shipment ;
+    ns1:carries ns1:HS6_486783 ;
+    ns1:consignee ns1:Company_001 ;
+    ns1:declaredValueUsd 4987.22 ;
+    ns1:destCountry ns1:Poland ;
+    ns1:destPort ns1:Gdansk ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 643.24 ;
+    ns1:originCountry ns1:France ;
+    ns1:originPort ns1:Le_Havre ;
+    ns1:productKeywords "PET bottles" ;
+    ns1:shipmentDate "2025-07-28"^^xsd:date ;
+    ns1:shipmentId "SHP-0044" ;
+    ns1:shipper ns1:Company_036 ;
+    ns1:units 156 .
+
+ns1:SHP_0045 a ns1:Shipment ;
+    ns1:carries ns1:HS6_199578 ;
+    ns1:consignee ns1:Company_020 ;
+    ns1:declaredValueUsd 9481.38 ;
+    ns1:destCountry ns1:Japan ;
+    ns1:destPort ns1:Tokyo ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 1416.03 ;
+    ns1:originCountry ns1:Turkey ;
+    ns1:originPort ns1:Mersin ;
+    ns1:productKeywords "Tea extract" ;
+    ns1:shipmentDate "2025-09-04"^^xsd:date ;
+    ns1:shipmentId "SHP-0045" ;
+    ns1:shipper ns1:Company_006 ;
+    ns1:units 347 .
+
+ns1:SHP_0046 a ns1:Shipment ;
+    ns1:carries ns1:HS6_121351 ;
+    ns1:consignee ns1:Company_024 ;
+    ns1:declaredValueUsd 2115.72 ;
+    ns1:destCountry ns1:Bangladesh ;
+    ns1:destPort ns1:Mongla ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Air" ;
+    ns1:netWeightKg 400.67 ;
+    ns1:originCountry ns1:South_Korea ;
+    ns1:originPort ns1:Incheon ;
+    ns1:productKeywords "Detergent base" ;
+    ns1:shipmentDate "2025-06-28"^^xsd:date ;
+    ns1:shipmentId "SHP-0046" ;
+    ns1:shipper ns1:Company_022 ;
+    ns1:units 126 .
+
+ns1:SHP_0047 a ns1:Shipment ;
+    ns1:carries ns1:HS6_124352 ;
+    ns1:consignee ns1:Company_018 ;
+    ns1:declaredValueUsd 2709.09 ;
+    ns1:destCountry ns1:France ;
+    ns1:destPort ns1:Le_Havre ;
+    ns1:incoterm "FOB" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 475.53 ;
+    ns1:originCountry ns1:Spain ;
+    ns1:originPort ns1:Barcelona ;
+    ns1:productKeywords "Tea extract" ;
+    ns1:shipmentDate "2025-08-30"^^xsd:date ;
+    ns1:shipmentId "SHP-0047" ;
+    ns1:shipper ns1:Company_031 ;
+    ns1:units 374 .
+
+ns1:SHP_0048 a ns1:Shipment ;
+    ns1:carries ns1:HS6_347109 ;
+    ns1:consignee ns1:Company_019 ;
+    ns1:declaredValueUsd 6441.01 ;
+    ns1:destCountry ns1:Germany ;
+    ns1:destPort ns1:Hamburg ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Rail" ;
+    ns1:netWeightKg 1185.19 ;
+    ns1:originCountry ns1:India ;
+    ns1:originPort ns1:Kolkata ;
+    ns1:productKeywords "Flavoring agents" ;
+    ns1:shipmentDate "2025-08-01"^^xsd:date ;
+    ns1:shipmentId "SHP-0048" ;
+    ns1:shipper ns1:Company_009 ;
+    ns1:units 456 .
+
+ns1:SHP_0049 a ns1:Shipment ;
+    ns1:carries ns1:HS6_106719 ;
+    ns1:consignee ns1:Company_012 ;
+    ns1:declaredValueUsd 5098.75 ;
+    ns1:destCountry ns1:Indonesia ;
+    ns1:destPort ns1:Jakarta ;
+    ns1:incoterm "CIF" ;
+    ns1:mode "Sea" ;
+    ns1:netWeightKg 774.47 ;
+    ns1:originCountry ns1:India ;
+    ns1:originPort ns1:Mundra ;
+    ns1:productKeywords "Coffee beans" ;
+    ns1:shipmentDate "2025-06-20"^^xsd:date ;
+    ns1:shipmentId "SHP-0049" ;
+    ns1:shipper ns1:Company_022 ;
+    ns1:units 189 .
+
+ns1:SHP_0050 a ns1:Shipment ;
+    ns1:carries ns1:HS6_339938 ;
+    ns1:consignee ns1:Company_006 ;
+    ns1:declaredValueUsd 8353.52 ;
+    ns1:destCountry ns1:United_States ;
+    ns1:destPort ns1:Long_Beach ;
+    ns1:incoterm "DAP" ;
+    ns1:mode "Road" ;
+    ns1:netWeightKg 1492.35 ;
+    ns1:originCountry ns1:Turkey ;
+    ns1:originPort ns1:Mersin ;
+    ns1:productKeywords "Flavoring agents" ;
+    ns1:shipmentDate "2025-09-25"^^xsd:date ;
+    ns1:shipmentId "SHP-0050" ;
+    ns1:shipper ns1:Company_020 ;
+    ns1:units 318 .
+
+ns1:SNA_CHI_01 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_CHI_2,
+        ns1:Plant_RAN_7 ;
+    ns1:productGroup "Snacks" ;
+    ns1:productId "SNA-CHI-01" ;
+    ns1:productSubgroup "Chips" ;
+    ns1:storedAt ns1:Storage_05,
+        ns1:Storage_06,
+        ns1:Storage_09 .
+
+ns1:SNA_CHI_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_CHI_2 ;
+    ns1:productGroup "Snacks" ;
+    ns1:productId "SNA-CHI-02" ;
+    ns1:productSubgroup "Chips" ;
+    ns1:storedAt ns1:Storage_03,
+        ns1:Storage_06,
+        ns1:Storage_09 .
+
+ns1:SNA_CHI_03 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_BAR_6,
+        ns1:Plant_RAN_7 ;
+    ns1:productGroup "Snacks" ;
+    ns1:productId "SNA-CHI-03" ;
+    ns1:productSubgroup "Chips" ;
+    ns1:storedAt ns1:Storage_06,
+        ns1:Storage_09 .
+
+ns1:SNA_NUT_01 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_DHA_1,
+        ns1:Plant_RAN_7 ;
+    ns1:productGroup "Snacks" ;
+    ns1:productId "SNA-NUT-01" ;
+    ns1:productSubgroup "Nuts" ;
+    ns1:storedAt ns1:Storage_04,
+        ns1:Storage_10 .
+
+ns1:SNA_NUT_02 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_CHI_2,
+        ns1:Plant_KHU_3,
+        ns1:Plant_SYL_4 ;
+    ns1:productGroup "Snacks" ;
+    ns1:productId "SNA-NUT-02" ;
+    ns1:productSubgroup "Nuts" ;
+    ns1:storedAt ns1:Storage_03,
+        ns1:Storage_05,
+        ns1:Storage_08 .
+
+ns1:SNA_NUT_03 a ns1:Product ;
+    ns1:manufacturedAt ns1:Plant_CHI_2,
+        ns1:Plant_RAJ_5 ;
+    ns1:productGroup "Snacks" ;
+    ns1:productId "SNA-NUT-03" ;
+    ns1:productSubgroup "Nuts" ;
+    ns1:storedAt ns1:Storage_03,
+        ns1:Storage_04 .
+
+:carries a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Commodity .
+
+:consignee a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Company .
+
+:declaredValueUsd a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:decimal .
+
+:destCountry a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Country .
+
+:destPort a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Port .
+
+:hasPort a owl:ObjectProperty ;
+    rdfs:domain :Country ;
+    rdfs:range :Port .
+
+:hs6 a owl:DatatypeProperty ;
+    rdfs:domain :Commodity ;
+    rdfs:range xsd:string .
+
+:incoterm a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:string .
+
+:locatedIn a owl:ObjectProperty .
+
+:manufacturedAt a owl:ObjectProperty ;
+    rdfs:domain :Product ;
+    rdfs:range :Plant .
+
+:mode a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:string .
+
+:netWeightKg a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:decimal .
+
+:originCountry a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Country .
+
+:originPort a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Port .
+
+:productGroup a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string .
+
+:productId a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string .
+
+:productKeywords a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:string .
+
+:productSubgroup a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string .
+
+:shipmentDate a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:date .
+
+:shipmentId a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:string .
+
+:shipper a owl:ObjectProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range :Company .
+
+:storedAt a owl:ObjectProperty ;
+    rdfs:domain :Product ;
+    rdfs:range :Storage .
+
+:units a owl:DatatypeProperty ;
+    rdfs:domain :Shipment ;
+    rdfs:range xsd:integer .
+
+rdfs:label a owl:AnnotationProperty .
+
+ns1:Chennai a ns1:Port ;
+    ns1:locatedIn ns1:India .
+
+ns1:Company_007 a ns1:Company .
+
+ns1:Company_011 a ns1:Company .
+
+ns1:Company_014 a ns1:Company .
+
+ns1:Company_021 a ns1:Company .
+
+ns1:Company_023 a ns1:Company .
+
+ns1:Company_024 a ns1:Company .
+
+ns1:Company_026 a ns1:Company .
+
+ns1:Company_029 a ns1:Company .
+
+ns1:Company_030 a ns1:Company .
+
+ns1:Company_032 a ns1:Company .
+
+ns1:Company_033 a ns1:Company .
+
+ns1:Company_037 a ns1:Company .
+
+ns1:Company_038 a ns1:Company .
+
+ns1:Company_041 a ns1:Company .
+
+ns1:Company_046 a ns1:Company .
+
+ns1:Company_047 a ns1:Company .
+
+ns1:Company_048 a ns1:Company .
+
+ns1:Company_054 a ns1:Company .
+
+ns1:Company_058 a ns1:Company .
+
+ns1:Durban a ns1:Port ;
+    ns1:locatedIn ns1:South_Africa .
+
+ns1:HS6_090524 a ns1:Commodity ;
+    ns1:hs6 "090524" .
+
+ns1:HS6_090978 a ns1:Commodity ;
+    ns1:hs6 "090978" .
+
+ns1:HS6_091429 a ns1:Commodity ;
+    ns1:hs6 "091429" .
+
+ns1:HS6_106719 a ns1:Commodity ;
+    ns1:hs6 "106719" .
+
+ns1:HS6_108384 a ns1:Commodity ;
+    ns1:hs6 "108384" .
+
+ns1:HS6_109399 a ns1:Commodity ;
+    ns1:hs6 "109399" .
+
+ns1:HS6_121351 a ns1:Commodity ;
+    ns1:hs6 "121351" .
+
+ns1:HS6_121473 a ns1:Commodity ;
+    ns1:hs6 "121473" .
+
+ns1:HS6_124352 a ns1:Commodity ;
+    ns1:hs6 "124352" .
+
+ns1:HS6_125346 a ns1:Commodity ;
+    ns1:hs6 "125346" .
+
+ns1:HS6_193303 a ns1:Commodity ;
+    ns1:hs6 "193303" .
+
+ns1:HS6_197143 a ns1:Commodity ;
+    ns1:hs6 "197143" .
+
+ns1:HS6_199353 a ns1:Commodity ;
+    ns1:hs6 "199353" .
+
+ns1:HS6_199578 a ns1:Commodity ;
+    ns1:hs6 "199578" .
+
+ns1:HS6_199663 a ns1:Commodity ;
+    ns1:hs6 "199663" .
+
+ns1:HS6_203100 a ns1:Commodity ;
+    ns1:hs6 "203100" .
+
+ns1:HS6_214746 a ns1:Commodity ;
+    ns1:hs6 "214746" .
+
+ns1:HS6_215375 a ns1:Commodity ;
+    ns1:hs6 "215375" .
+
+ns1:HS6_215667 a ns1:Commodity ;
+    ns1:hs6 "215667" .
+
+ns1:HS6_216299 a ns1:Commodity ;
+    ns1:hs6 "216299" .
+
+ns1:HS6_223467 a ns1:Commodity ;
+    ns1:hs6 "223467" .
+
+ns1:HS6_223545 a ns1:Commodity ;
+    ns1:hs6 "223545" .
+
+ns1:HS6_227387 a ns1:Commodity ;
+    ns1:hs6 "227387" .
+
+ns1:HS6_240132 a ns1:Commodity ;
+    ns1:hs6 "240132" .
+
+ns1:HS6_240598 a ns1:Commodity ;
+    ns1:hs6 "240598" .
+
+ns1:HS6_243465 a ns1:Commodity ;
+    ns1:hs6 "243465" .
+
+ns1:HS6_244980 a ns1:Commodity ;
+    ns1:hs6 "244980" .
+
+ns1:HS6_246518 a ns1:Commodity ;
+    ns1:hs6 "246518" .
+
+ns1:HS6_247262 a ns1:Commodity ;
+    ns1:hs6 "247262" .
+
+ns1:HS6_248095 a ns1:Commodity ;
+    ns1:hs6 "248095" .
+
+ns1:HS6_331171 a ns1:Commodity ;
+    ns1:hs6 "331171" .
+
+ns1:HS6_333010 a ns1:Commodity ;
+    ns1:hs6 "333010" .
+
+ns1:HS6_333406 a ns1:Commodity ;
+    ns1:hs6 "333406" .
+
+ns1:HS6_333676 a ns1:Commodity ;
+    ns1:hs6 "333676" .
+
+ns1:HS6_333745 a ns1:Commodity ;
+    ns1:hs6 "333745" .
+
+ns1:HS6_338069 a ns1:Commodity ;
+    ns1:hs6 "338069" .
+
+ns1:HS6_338687 a ns1:Commodity ;
+    ns1:hs6 "338687" .
+
+ns1:HS6_339938 a ns1:Commodity ;
+    ns1:hs6 "339938" .
+
+ns1:HS6_341586 a ns1:Commodity ;
+    ns1:hs6 "341586" .
+
+ns1:HS6_344332 a ns1:Commodity ;
+    ns1:hs6 "344332" .
+
+ns1:HS6_345951 a ns1:Commodity ;
+    ns1:hs6 "345951" .
+
+ns1:HS6_347109 a ns1:Commodity ;
+    ns1:hs6 "347109" .
+
+ns1:HS6_347382 a ns1:Commodity ;
+    ns1:hs6 "347382" .
+
+ns1:HS6_482628 a ns1:Commodity ;
+    ns1:hs6 "482628" .
+
+ns1:HS6_483166 a ns1:Commodity ;
+    ns1:hs6 "483166" .
+
+ns1:HS6_484828 a ns1:Commodity ;
+    ns1:hs6 "484828" .
+
+ns1:HS6_485634 a ns1:Commodity ;
+    ns1:hs6 "485634" .
+
+ns1:HS6_486783 a ns1:Commodity ;
+    ns1:hs6 "486783" .
+
+ns1:HS6_498708 a ns1:Commodity ;
+    ns1:hs6 "498708" .
+
+ns1:HS6_499670 a ns1:Commodity ;
+    ns1:hs6 "499670" .
+
+ns1:Ho_Chi_Minh a ns1:Port ;
+    ns1:locatedIn ns1:Vietnam .
+
+ns1:Istanbul a ns1:Port ;
+    ns1:locatedIn ns1:Turkey .
+
+ns1:Khalifa a ns1:Port ;
+    ns1:locatedIn ns1:UAE .
+
+ns1:Kolkata a ns1:Port ;
+    ns1:locatedIn ns1:India .
+
+ns1:London_Gateway a ns1:Port ;
+    ns1:locatedIn ns1:UK .
+
+ns1:Ningbo a ns1:Port ;
+    ns1:locatedIn ns1:China .
+
+ns1:Paranagua a ns1:Port ;
+    ns1:locatedIn ns1:Brazil .
+
+ns1:Surabaya a ns1:Port ;
+    ns1:locatedIn ns1:Indonesia .
+
+ns1:Tokyo a ns1:Port ;
+    ns1:locatedIn ns1:Japan .
+
+ns1:Veracruz a ns1:Port ;
+    ns1:locatedIn ns1:Mexico .
+
+:Plant a owl:Class .
+
+:Storage a owl:Class .
+
+ns1:Bremerhaven a ns1:Port ;
+    ns1:locatedIn ns1:Germany .
+
+ns1:Chattogram a ns1:Port ;
+    ns1:locatedIn ns1:Bangladesh .
+
+ns1:Company_001 a ns1:Company .
+
+ns1:Company_004 a ns1:Company .
+
+ns1:Company_009 a ns1:Company .
+
+ns1:Company_010 a ns1:Company .
+
+ns1:Company_012 a ns1:Company .
+
+ns1:Company_015 a ns1:Company .
+
+ns1:Company_017 a ns1:Company .
+
+ns1:Company_018 a ns1:Company .
+
+ns1:Company_019 a ns1:Company .
+
+ns1:Company_025 a ns1:Company .
+
+ns1:Company_027 a ns1:Company .
+
+ns1:Company_028 a ns1:Company .
+
+ns1:Company_036 a ns1:Company .
+
+ns1:Company_043 a ns1:Company .
+
+ns1:Company_044 a ns1:Company .
+
+ns1:Company_049 a ns1:Company .
+
+ns1:Company_050 a ns1:Company .
+
+ns1:Company_059 a ns1:Company .
+
+ns1:Company_060 a ns1:Company .
+
+ns1:Izmir a ns1:Port ;
+    ns1:locatedIn ns1:Turkey .
+
+ns1:Jebel_Ali a ns1:Port ;
+    ns1:locatedIn ns1:UAE .
+
+ns1:Kobe a ns1:Port ;
+    ns1:locatedIn ns1:Japan .
+
+ns1:Marseille a ns1:Port ;
+    ns1:locatedIn ns1:France .
+
+ns1:Mersin a ns1:Port ;
+    ns1:locatedIn ns1:Turkey .
+
+ns1:New_York a ns1:Port ;
+    ns1:locatedIn ns1:United_States .
+
+ns1:Shanghai a ns1:Port ;
+    ns1:locatedIn ns1:China .
+
+ns1:South_Africa a ns1:Country .
+
+ns1:UK a ns1:Country .
+
+ns1:Valencia a ns1:Port ;
+    ns1:locatedIn ns1:Spain .
+
+ns1:Yokohama a ns1:Port ;
+    ns1:locatedIn ns1:Japan .
+
+:Commodity a owl:Class .
+
+:Company a owl:Class .
+
+ns1:Busan a ns1:Port ;
+    ns1:locatedIn ns1:South_Korea .
+
+ns1:Company_006 a ns1:Company .
+
+ns1:Company_008 a ns1:Company .
+
+ns1:Company_031 a ns1:Company .
+
+ns1:Company_040 a ns1:Company .
+
+ns1:Company_052 a ns1:Company .
+
+ns1:Company_056 a ns1:Company .
+
+ns1:Company_057 a ns1:Company .
+
+ns1:Gdansk a ns1:Port ;
+    ns1:locatedIn ns1:Poland .
+
+ns1:Genoa a ns1:Port ;
+    ns1:locatedIn ns1:Italy .
+
+ns1:Haiphong a ns1:Port ;
+    ns1:locatedIn ns1:Vietnam .
+
+ns1:Los_Angeles a ns1:Port ;
+    ns1:locatedIn ns1:United_States .
+
+ns1:Mongla a ns1:Port ;
+    ns1:locatedIn ns1:Bangladesh .
+
+ns1:Mundra a ns1:Port ;
+    ns1:locatedIn ns1:India .
+
+ns1:Rotterdam a ns1:Port ;
+    ns1:locatedIn ns1:Netherlands .
+
+ns1:Storage_08 a ns1:Storage .
+
+ns1:Trieste a ns1:Port ;
+    ns1:locatedIn ns1:Italy .
+
+:Country a owl:Class .
+
+:Port a owl:Class .
+
+ns1:Barcelona a ns1:Port ;
+    ns1:locatedIn ns1:Spain .
+
+ns1:Company_016 a ns1:Company .
+
+ns1:Company_053 a ns1:Company .
+
+ns1:Company_055 a ns1:Company .
+
+ns1:Gdynia a ns1:Port ;
+    ns1:locatedIn ns1:Poland .
+
+ns1:Jakarta a ns1:Port ;
+    ns1:locatedIn ns1:Indonesia .
+
+ns1:Le_Havre a ns1:Port ;
+    ns1:locatedIn ns1:France .
+
+ns1:Manzanillo a ns1:Port ;
+    ns1:locatedIn ns1:Mexico .
+
+ns1:Netherlands a ns1:Country .
+
+ns1:Plant_RAJ_5 a ns1:Plant .
+
+ns1:Santos a ns1:Port ;
+    ns1:locatedIn ns1:Brazil .
+
+ns1:Storage_01 a ns1:Storage .
+
+ns1:Storage_02 a ns1:Storage .
+
+ns1:Storage_04 a ns1:Storage .
+
+ns1:Storage_05 a ns1:Storage .
+
+ns1:Storage_07 a ns1:Storage .
+
+ns1:Storage_10 a ns1:Storage .
+
+ns1:China a ns1:Country .
+
+ns1:Company_020 a ns1:Company .
+
+ns1:Company_022 a ns1:Company .
+
+ns1:Hamburg a ns1:Port ;
+    ns1:locatedIn ns1:Germany .
+
+ns1:Incheon a ns1:Port ;
+    ns1:locatedIn ns1:South_Korea .
+
+ns1:Long_Beach a ns1:Port ;
+    ns1:locatedIn ns1:United_States .
+
+ns1:Plant_RAN_7 a ns1:Plant .
+
+ns1:Plant_SYL_4 a ns1:Plant .
+
+ns1:Storage_03 a ns1:Storage .
+
+ns1:UAE a ns1:Country .
+
+:Product a owl:Class .
+
+ns1:Plant_DHA_1 a ns1:Plant .
+
+ns1:Storage_06 a ns1:Storage .
+
+ns1:Storage_09 a ns1:Storage .
+
+ns1:Vietnam a ns1:Country .
+
+ns1:Bangladesh a ns1:Country .
+
+ns1:Brazil a ns1:Country .
+
+ns1:Indonesia a ns1:Country .
+
+ns1:Mexico a ns1:Country .
+
+ns1:Plant_CHI_2 a ns1:Plant .
+
+ns1:Plant_KHU_3 a ns1:Plant .
+
+ns1:France a ns1:Country .
+
+ns1:India a ns1:Country .
+
+ns1:Italy a ns1:Country .
+
+ns1:Japan a ns1:Country .
+
+ns1:Spain a ns1:Country .
+
+ns1:Turkey a ns1:Country .
+
+ns1:Germany a ns1:Country .
+
+ns1:Plant_BAR_6 a ns1:Plant .
+
+ns1:Poland a ns1:Country .
+
+ns1:South_Korea a ns1:Country .
+
+ns1:United_States a ns1:Country .
+
+:Shipment a owl:Class .
+

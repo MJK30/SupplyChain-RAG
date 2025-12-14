@@ -1,0 +1,26 @@
+@prefix :      <http://example.org/supply#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+
+
+:Observation    a owl:Class .
+:Metric         a owl:Class .
+
+
+:observedFor    a owl:ObjectProperty .      # Observation -> (Country | Product | ProductGroup | Company)
+:hasMetric      a owl:ObjectProperty ; rdfs:domain :Observation ; rdfs:range :Metric .
+:periodStart    a owl:DatatypeProperty ; rdfs:domain :Observation ; rdfs:range xsd:date .
+:periodEnd      a owl:DatatypeProperty ; rdfs:domain :Observation ; rdfs:range xsd:date .
+:value          a owl:DatatypeProperty ; rdfs:domain :Observation ; rdfs:range xsd:decimal .
+:unit           a owl:DatatypeProperty ; rdfs:domain :Observation ; rdfs:range xsd:string .
+
+
+:ShipmentValueUSD      a :Metric .
+:ShipmentWeightKG      a :Metric .
+:DeliveriesUnits       a :Metric .
+:ProductionUnits       a :Metric .
+:SalesOrdersUnits      a :Metric .
+
+
+rdfs:label a owl:AnnotationProperty .

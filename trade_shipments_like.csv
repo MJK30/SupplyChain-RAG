@@ -1,0 +1,51 @@
+shipment_id,shipment_date,shipper_company,consignee_company,origin_country,origin_port,dest_country,dest_port,hs6,mode,incoterm,net_weight_kg,declared_value_usd,units,product_keywords
+SHP-0001,2025-09-16,Company_008,Company_020,Japan,Yokohama,Mexico,Manzanillo,484828,Sea,EXW,436.32,2393.96,311,Snack pellets
+SHP-0002,2025-06-15,Company_033,Company_040,Poland,Gdynia,Vietnam,Haiphong,248095,Road,FOB,562.81,3541.45,147,Printed materials
+SHP-0003,2025-08-24,Company_057,Company_054,Indonesia,Jakarta,Turkey,Istanbul,331171,Air,CIF,675.41,2778.49,144,Flavoring agents
+SHP-0004,2025-07-28,Company_036,Company_011,Bangladesh,Mongla,Italy,Genoa,243465,Road,DDP,522.13,1987.07,193,Paper cartons
+SHP-0005,2025-09-24,Company_016,Company_015,Germany,Hamburg,UAE,Jebel Ali,333010,Air,FOB,870.49,10098.21,486,PET bottles
+SHP-0006,2025-09-09,Company_056,Company_022,Germany,Hamburg,Italy,Trieste,347382,Road,CIF,469.67,1009.39,156,Flavoring agents
+SHP-0007,2025-06-08,Company_052,Company_027,Poland,Gdansk,United States,New York,215667,Sea,FOB,726.54,1914.71,642,Cosmetic base
+SHP-0008,2025-07-02,Company_047,Company_022,United States,Los Angeles,Bangladesh,Chattogram,247262,Rail,DAP,745.54,5813.27,234,Paper cartons
+SHP-0009,2025-08-01,Company_029,Company_053,Italy,Genoa,United States,New York,240132,Road,DAP,434.14,2963.51,166,Palm oil
+SHP-0010,2025-06-25,Company_056,Company_026,India,Mundra,Poland,Gdansk,214746,Road,CIF,495.04,1043.06,499,Polyester fabric
+SHP-0011,2025-08-05,Company_014,Company_004,Spain,Valencia,Italy,Trieste,090978,Air,FOB,461.95,4698.66,298,Paper cartons
+SHP-0012,2025-06-11,Company_055,Company_012,Germany,Hamburg,United States,Long Beach,109399,Sea,DDP,613.19,3456.0,139,Cosmetic base
+SHP-0013,2025-07-29,Company_043,Company_038,Spain,Barcelona,France,Marseille,125346,Air,EXW,2009.26,13488.45,920,Printed materials
+SHP-0014,2025-09-21,Company_060,Company_049,Germany,Bremerhaven,China,Shanghai,108384,Air,EXW,1166.7,10345.57,264,Paper cartons
+SHP-0015,2025-09-29,Company_057,Company_016,UAE,Jebel Ali,Indonesia,Surabaya,244980,Rail,FOB,319.41,1113.79,204,Corn starch
+SHP-0016,2025-08-02,Company_017,Company_008,United States,Los Angeles,Spain,Barcelona,199353,Rail,DDP,384.37,2651.93,394,Polyester fabric
+SHP-0017,2025-08-10,Company_058,Company_060,India,Mundra,United States,Long Beach,090524,Air,DAP,370.26,3091.64,319,Detergent base
+SHP-0018,2025-06-17,Company_028,Company_037,China,Shanghai,Vietnam,Haiphong,240598,Air,DAP,1578.69,9145.37,1375,PET bottles
+SHP-0019,2025-09-19,Company_020,Company_025,India,Chennai,Brazil,Santos,341586,Air,CIF,981.09,4404.88,550,Corn starch
+SHP-0020,2025-07-19,Company_052,Company_053,Mexico,Manzanillo,South Korea,Busan,485634,Air,FOB,622.09,2512.88,1045,PET bottles
+SHP-0021,2025-07-06,Company_055,Company_031,Turkey,Izmir,Poland,Gdynia,193303,Road,EXW,582.2,1774.46,786,Paper cartons
+SHP-0022,2025-06-14,Company_050,Company_018,UAE,Khalifa,Italy,Trieste,091429,Rail,FOB,841.99,5122.91,370,Coffee beans
+SHP-0023,2025-09-27,Company_028,Company_023,Netherlands,Rotterdam,South Korea,Incheon,333406,Sea,DDP,793.04,3986.74,178,Tea extract
+SHP-0024,2025-07-10,Company_044,Company_048,Poland,Gdynia,Brazil,Santos,345951,Rail,DDP,463.69,1048.33,352,Snack pellets
+SHP-0025,2025-08-10,Company_027,Company_021,Brazil,Santos,Indonesia,Jakarta,216299,Rail,DAP,2716.34,9497.21,884,PET bottles
+SHP-0026,2025-07-07,Company_020,Company_019,Poland,Gdynia,South Korea,Incheon,227387,Air,FOB,806.68,2777.63,369,Tea extract
+SHP-0027,2025-07-02,Company_043,Company_041,South Africa,Durban,Netherlands,Rotterdam,344332,Sea,FOB,757.92,1978.2,178,Flavoring agents
+SHP-0028,2025-08-23,Company_040,Company_056,Germany,Bremerhaven,UK,London Gateway,333676,Air,CIF,758.52,8589.16,801,Detergent base
+SHP-0029,2025-07-29,Company_001,Company_059,United States,Los Angeles,South Korea,Busan,498708,Air,FOB,1057.56,11764.17,215,Corn starch
+SHP-0030,2025-07-28,Company_052,Company_030,France,Marseille,Spain,Barcelona,338687,Air,DAP,525.44,5262.44,154,Polyester fabric
+SHP-0031,2025-07-11,Company_049,Company_016,Bangladesh,Mongla,Italy,Genoa,197143,Rail,EXW,574.74,1613.48,197,Tea extract
+SHP-0032,2025-07-30,Company_006,Company_010,Vietnam,Ho Chi Minh,Bangladesh,Chattogram,483166,Rail,DDP,717.86,5129.42,277,Cosmetic base
+SHP-0033,2025-09-05,Company_004,Company_015,Japan,Kobe,Brazil,Santos,499670,Rail,EXW,590.86,3449.07,347,Cosmetic base
+SHP-0034,2025-07-14,Company_055,Company_059,Japan,Kobe,Spain,Valencia,223467,Sea,DAP,552.27,2688.04,232,Snack pellets
+SHP-0035,2025-08-22,Company_044,Company_053,Brazil,Paranagua,Mexico,Manzanillo,338069,Sea,FOB,1577.62,6634.0,734,Cosmetic base
+SHP-0036,2025-07-06,Company_009,Company_057,South Korea,Busan,Mexico,Veracruz,215375,Rail,DAP,564.39,2413.77,157,Cosmetic base
+SHP-0037,2025-09-16,Company_017,Company_055,Germany,Hamburg,France,Le Havre,203100,Air,CIF,562.71,6493.52,121,PET bottles
+SHP-0038,2025-08-17,Company_040,Company_010,Turkey,Izmir,Vietnam,Haiphong,333745,Air,DDP,1581.54,9418.47,543,Detergent base
+SHP-0039,2025-08-28,Company_046,Company_008,Mexico,Manzanillo,Netherlands,Rotterdam,199663,Sea,DDP,1590.76,9410.18,386,Snack pellets
+SHP-0040,2025-09-17,Company_016,Company_007,Indonesia,Jakarta,United States,Long Beach,246518,Rail,FOB,573.48,3324.75,319,Cosmetic base
+SHP-0041,2025-09-12,Company_053,Company_032,United States,Long Beach,South Korea,Incheon,482628,Rail,DDP,1090.94,3506.75,300,Tea extract
+SHP-0042,2025-08-18,Company_050,Company_031,South Korea,Incheon,Japan,Yokohama,121473,Road,DDP,604.66,3438.27,651,Snack pellets
+SHP-0043,2025-08-29,Company_025,Company_022,China,Ningbo,France,Le Havre,223545,Rail,DDP,1652.96,4143.9,350,Polyester fabric
+SHP-0044,2025-07-28,Company_036,Company_001,France,Le Havre,Poland,Gdansk,486783,Road,DAP,643.24,4987.22,156,PET bottles
+SHP-0045,2025-09-04,Company_006,Company_020,Turkey,Mersin,Japan,Tokyo,199578,Rail,DAP,1416.03,9481.38,347,Tea extract
+SHP-0046,2025-06-28,Company_022,Company_024,South Korea,Incheon,Bangladesh,Mongla,121351,Air,CIF,400.67,2115.72,126,Detergent base
+SHP-0047,2025-08-30,Company_031,Company_018,Spain,Barcelona,France,Le Havre,124352,Rail,FOB,475.53,2709.09,374,Tea extract
+SHP-0048,2025-08-01,Company_009,Company_019,India,Kolkata,Germany,Hamburg,347109,Rail,DAP,1185.19,6441.01,456,Flavoring agents
+SHP-0049,2025-06-20,Company_022,Company_012,India,Mundra,Indonesia,Jakarta,106719,Sea,CIF,774.47,5098.75,189,Coffee beans
+SHP-0050,2025-09-25,Company_020,Company_006,Turkey,Mersin,United States,Long Beach,339938,Road,DAP,1492.35,8353.52,318,Flavoring agents

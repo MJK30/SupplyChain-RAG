@@ -1,0 +1,2251 @@
+@prefix : <http://example.org/supply#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Obs_Country_Bangladesh_2025W28_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Bangladesh ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Bangladesh_2025W28_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Bangladesh ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "USD" ;
+    :value 1613.48 .
+
+:Obs_Country_Bangladesh_2025W28_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Bangladesh ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "kg" ;
+    :value 574.74 .
+
+:Obs_Country_Bangladesh_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Bangladesh ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Bangladesh_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Bangladesh ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 1987.07 .
+
+:Obs_Country_Bangladesh_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Bangladesh ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 522.13 .
+
+:Obs_Country_Brazil_2025W32_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Brazil ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Brazil_2025W32_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Brazil ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "USD" ;
+    :value 9497.21 .
+
+:Obs_Country_Brazil_2025W32_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Brazil ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "kg" ;
+    :value 2716.34 .
+
+:Obs_Country_Brazil_2025W34_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Brazil ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Brazil_2025W34_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Brazil ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "USD" ;
+    :value 6634.0 .
+
+:Obs_Country_Brazil_2025W34_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Brazil ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "kg" ;
+    :value 1577.62 .
+
+:Obs_Country_China_2025W25_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :China ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_China_2025W25_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :China ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "USD" ;
+    :value 9145.37 .
+
+:Obs_Country_China_2025W25_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :China ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "kg" ;
+    :value 1578.69 .
+
+:Obs_Country_China_2025W35_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :China ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_China_2025W35_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :China ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "USD" ;
+    :value 4143.9 .
+
+:Obs_Country_China_2025W35_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :China ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "kg" ;
+    :value 1652.96 .
+
+:Obs_Country_France_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :France ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 2.0 .
+
+:Obs_Country_France_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :France ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 10249.66 .
+
+:Obs_Country_France_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :France ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 1168.68 .
+
+:Obs_Country_Germany_2025W24_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Germany ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Germany_2025W24_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Germany ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "USD" ;
+    :value 3456.0 .
+
+:Obs_Country_Germany_2025W24_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Germany ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "kg" ;
+    :value 613.19 .
+
+:Obs_Country_Germany_2025W34_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Germany ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Germany_2025W34_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Germany ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "USD" ;
+    :value 8589.16 .
+
+:Obs_Country_Germany_2025W34_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Germany ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "kg" ;
+    :value 758.52 .
+
+:Obs_Country_Germany_2025W37_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Germany_2025W37_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "USD" ;
+    :value 1009.39 .
+
+:Obs_Country_Germany_2025W37_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "kg" ;
+    :value 469.67 .
+
+:Obs_Country_Germany_2025W38_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "count" ;
+    :value 2.0 .
+
+:Obs_Country_Germany_2025W38_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "USD" ;
+    :value 16839.09 .
+
+:Obs_Country_Germany_2025W38_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "kg" ;
+    :value 1729.41 .
+
+:Obs_Country_Germany_2025W39_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Germany_2025W39_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "USD" ;
+    :value 10098.21 .
+
+:Obs_Country_Germany_2025W39_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Germany ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "kg" ;
+    :value 870.49 .
+
+:Obs_Country_India_2025W25_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :India ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_India_2025W25_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :India ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "USD" ;
+    :value 5098.75 .
+
+:Obs_Country_India_2025W25_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :India ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "kg" ;
+    :value 774.47 .
+
+:Obs_Country_India_2025W26_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :India ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_India_2025W26_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :India ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "USD" ;
+    :value 1043.06 .
+
+:Obs_Country_India_2025W26_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :India ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "kg" ;
+    :value 495.04 .
+
+:Obs_Country_India_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :India ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_India_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :India ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 6441.01 .
+
+:Obs_Country_India_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :India ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 1185.19 .
+
+:Obs_Country_India_2025W32_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :India ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_India_2025W32_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :India ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "USD" ;
+    :value 3091.64 .
+
+:Obs_Country_India_2025W32_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :India ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "kg" ;
+    :value 370.26 .
+
+:Obs_Country_India_2025W38_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :India ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_India_2025W38_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :India ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "USD" ;
+    :value 4404.88 .
+
+:Obs_Country_India_2025W38_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :India ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "kg" ;
+    :value 981.09 .
+
+:Obs_Country_Indonesia_2025W34_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Indonesia ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Indonesia_2025W34_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Indonesia ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "USD" ;
+    :value 2778.49 .
+
+:Obs_Country_Indonesia_2025W34_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Indonesia ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "kg" ;
+    :value 675.41 .
+
+:Obs_Country_Indonesia_2025W38_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Indonesia ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Indonesia_2025W38_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Indonesia ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "USD" ;
+    :value 3324.75 .
+
+:Obs_Country_Indonesia_2025W38_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Indonesia ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "kg" ;
+    :value 573.48 .
+
+:Obs_Country_Italy_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Italy ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Italy_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Italy ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 2963.51 .
+
+:Obs_Country_Italy_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Italy ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 434.14 .
+
+:Obs_Country_Japan_2025W29_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Japan ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Japan_2025W29_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Japan ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "USD" ;
+    :value 2688.04 .
+
+:Obs_Country_Japan_2025W29_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Japan ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "kg" ;
+    :value 552.27 .
+
+:Obs_Country_Japan_2025W36_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Japan ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Japan_2025W36_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Japan ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "USD" ;
+    :value 3449.07 .
+
+:Obs_Country_Japan_2025W36_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Japan ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "kg" ;
+    :value 590.86 .
+
+:Obs_Country_Japan_2025W38_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Japan ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Japan_2025W38_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Japan ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "USD" ;
+    :value 2393.96 .
+
+:Obs_Country_Japan_2025W38_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Japan ;
+    :periodEnd "2025-09-21"^^xsd:date ;
+    :periodStart "2025-09-15"^^xsd:date ;
+    :unit "kg" ;
+    :value 436.32 .
+
+:Obs_Country_Mexico_2025W29_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Mexico ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Mexico_2025W29_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Mexico ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "USD" ;
+    :value 2512.88 .
+
+:Obs_Country_Mexico_2025W29_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Mexico ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "kg" ;
+    :value 622.09 .
+
+:Obs_Country_Mexico_2025W35_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Mexico ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Mexico_2025W35_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Mexico ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "USD" ;
+    :value 9410.18 .
+
+:Obs_Country_Mexico_2025W35_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Mexico ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "kg" ;
+    :value 1590.76 .
+
+:Obs_Country_Netherlands_2025W39_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Netherlands ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Netherlands_2025W39_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Netherlands ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "USD" ;
+    :value 3986.74 .
+
+:Obs_Country_Netherlands_2025W39_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Netherlands ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "kg" ;
+    :value 793.04 .
+
+:Obs_Country_Poland_2025W23_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Poland ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Poland_2025W23_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Poland ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "USD" ;
+    :value 1914.71 .
+
+:Obs_Country_Poland_2025W23_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Poland ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "kg" ;
+    :value 726.54 .
+
+:Obs_Country_Poland_2025W24_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Poland ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Poland_2025W24_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Poland ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "USD" ;
+    :value 3541.45 .
+
+:Obs_Country_Poland_2025W24_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Poland ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "kg" ;
+    :value 562.81 .
+
+:Obs_Country_Poland_2025W28_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Poland ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "count" ;
+    :value 2.0 .
+
+:Obs_Country_Poland_2025W28_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Poland ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "USD" ;
+    :value 3825.96 .
+
+:Obs_Country_Poland_2025W28_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Poland ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "kg" ;
+    :value 1270.37 .
+
+:Obs_Country_South_Africa_2025W27_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :South_Africa ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_South_Africa_2025W27_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :South_Africa ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "USD" ;
+    :value 1978.2 .
+
+:Obs_Country_South_Africa_2025W27_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :South_Africa ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "kg" ;
+    :value 757.92 .
+
+:Obs_Country_South_Korea_2025W26_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_South_Korea_2025W26_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "USD" ;
+    :value 2115.72 .
+
+:Obs_Country_South_Korea_2025W26_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "kg" ;
+    :value 400.67 .
+
+:Obs_Country_South_Korea_2025W27_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_South_Korea_2025W27_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "USD" ;
+    :value 2413.77 .
+
+:Obs_Country_South_Korea_2025W27_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "kg" ;
+    :value 564.39 .
+
+:Obs_Country_South_Korea_2025W34_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_South_Korea_2025W34_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "USD" ;
+    :value 3438.27 .
+
+:Obs_Country_South_Korea_2025W34_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :South_Korea ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "kg" ;
+    :value 604.66 .
+
+:Obs_Country_Spain_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Spain_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 13488.45 .
+
+:Obs_Country_Spain_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 2009.26 .
+
+:Obs_Country_Spain_2025W32_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Spain_2025W32_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "USD" ;
+    :value 4698.66 .
+
+:Obs_Country_Spain_2025W32_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "kg" ;
+    :value 461.95 .
+
+:Obs_Country_Spain_2025W35_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Spain_2025W35_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "USD" ;
+    :value 2709.09 .
+
+:Obs_Country_Spain_2025W35_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Spain ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "kg" ;
+    :value 475.53 .
+
+:Obs_Country_Turkey_2025W27_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Turkey_2025W27_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "USD" ;
+    :value 1774.46 .
+
+:Obs_Country_Turkey_2025W27_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "kg" ;
+    :value 582.2 .
+
+:Obs_Country_Turkey_2025W33_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Turkey_2025W33_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "USD" ;
+    :value 9418.47 .
+
+:Obs_Country_Turkey_2025W33_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "kg" ;
+    :value 1581.54 .
+
+:Obs_Country_Turkey_2025W36_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Turkey_2025W36_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "USD" ;
+    :value 9481.38 .
+
+:Obs_Country_Turkey_2025W36_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "kg" ;
+    :value 1416.03 .
+
+:Obs_Country_Turkey_2025W39_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Turkey_2025W39_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "USD" ;
+    :value 8353.52 .
+
+:Obs_Country_Turkey_2025W39_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Turkey ;
+    :periodEnd "2025-09-28"^^xsd:date ;
+    :periodStart "2025-09-22"^^xsd:date ;
+    :unit "kg" ;
+    :value 1492.35 .
+
+:Obs_Country_UAE_2025W24_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :UAE ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_UAE_2025W24_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :UAE ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "USD" ;
+    :value 5122.91 .
+
+:Obs_Country_UAE_2025W24_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :UAE ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "kg" ;
+    :value 841.99 .
+
+:Obs_Country_UAE_2025W40_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :UAE ;
+    :periodEnd "2025-10-05"^^xsd:date ;
+    :periodStart "2025-09-29"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_UAE_2025W40_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :UAE ;
+    :periodEnd "2025-10-05"^^xsd:date ;
+    :periodStart "2025-09-29"^^xsd:date ;
+    :unit "USD" ;
+    :value 1113.79 .
+
+:Obs_Country_UAE_2025W40_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :UAE ;
+    :periodEnd "2025-10-05"^^xsd:date ;
+    :periodStart "2025-09-29"^^xsd:date ;
+    :unit "kg" ;
+    :value 319.41 .
+
+:Obs_Country_United_States_2025W27_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :United_States ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_United_States_2025W27_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :United_States ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "USD" ;
+    :value 5813.27 .
+
+:Obs_Country_United_States_2025W27_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :United_States ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "kg" ;
+    :value 745.54 .
+
+:Obs_Country_United_States_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :United_States ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 2.0 .
+
+:Obs_Country_United_States_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :United_States ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 14416.1 .
+
+:Obs_Country_United_States_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :United_States ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 1441.93 .
+
+:Obs_Country_United_States_2025W37_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :United_States ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_United_States_2025W37_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :United_States ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "USD" ;
+    :value 3506.75 .
+
+:Obs_Country_United_States_2025W37_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :United_States ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "kg" ;
+    :value 1090.94 .
+
+:Obs_Country_Vietnam_2025W31_Count a :Observation ;
+    :hasMetric :ShipmentsCount ;
+    :observedFor :Vietnam ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "count" ;
+    :value 1.0 .
+
+:Obs_Country_Vietnam_2025W31_ValueUSD a :Observation ;
+    :hasMetric :ShipmentValueUSD ;
+    :observedFor :Vietnam ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "USD" ;
+    :value 5129.42 .
+
+:Obs_Country_Vietnam_2025W31_WeightKG a :Observation ;
+    :hasMetric :ShipmentWeightKG ;
+    :observedFor :Vietnam ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "kg" ;
+    :value 717.86 .
+
+:Obs_Product_BEV_COL_02_2025W24_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 771.0 .
+
+:Obs_Product_BEV_COL_02_2025W24_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 1092.0 .
+
+:Obs_Product_BEV_COL_02_2025W24_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 792.0 .
+
+:Obs_Product_BEV_COL_02_2025W31_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1117.0 .
+
+:Obs_Product_BEV_COL_02_2025W31_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1365.0 .
+
+:Obs_Product_BEV_COL_02_2025W31_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1276.0 .
+
+:Obs_Product_BEV_COL_02_2025W35_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 654.0 .
+
+:Obs_Product_BEV_COL_02_2025W35_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 680.0 .
+
+:Obs_Product_BEV_COL_02_2025W35_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 718.0 .
+
+:Obs_Product_BEV_COL_03_2025W23_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 931.0 .
+
+:Obs_Product_BEV_COL_03_2025W23_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 1016.0 .
+
+:Obs_Product_BEV_COL_03_2025W23_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 1045.0 .
+
+:Obs_Product_BEV_COL_03_2025W28_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 537.0 .
+
+:Obs_Product_BEV_COL_03_2025W28_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 869.0 .
+
+:Obs_Product_BEV_COL_03_2025W28_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 854.0 .
+
+:Obs_Product_BEV_COL_03_2025W30_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 699.0 .
+
+:Obs_Product_BEV_COL_03_2025W30_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 762.0 .
+
+:Obs_Product_BEV_COL_03_2025W30_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 808.0 .
+
+:Obs_Product_BEV_COL_03_2025W32_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "units" ;
+    :value 729.0 .
+
+:Obs_Product_BEV_COL_03_2025W32_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "units" ;
+    :value 1078.0 .
+
+:Obs_Product_BEV_COL_03_2025W32_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_COL_03 ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "units" ;
+    :value 790.0 .
+
+:Obs_Product_BEV_JUI_01_2025W22_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-01"^^xsd:date ;
+    :periodStart "2025-05-26"^^xsd:date ;
+    :unit "units" ;
+    :value 922.0 .
+
+:Obs_Product_BEV_JUI_01_2025W22_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-01"^^xsd:date ;
+    :periodStart "2025-05-26"^^xsd:date ;
+    :unit "units" ;
+    :value 1076.0 .
+
+:Obs_Product_BEV_JUI_01_2025W22_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-01"^^xsd:date ;
+    :periodStart "2025-05-26"^^xsd:date ;
+    :unit "units" ;
+    :value 942.0 .
+
+:Obs_Product_BEV_JUI_01_2025W23_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 792.0 .
+
+:Obs_Product_BEV_JUI_01_2025W23_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 995.0 .
+
+:Obs_Product_BEV_JUI_01_2025W23_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 875.0 .
+
+:Obs_Product_BEV_JUI_01_2025W26_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 1242.0 .
+
+:Obs_Product_BEV_JUI_01_2025W26_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 1566.0 .
+
+:Obs_Product_BEV_JUI_01_2025W26_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 1336.0 .
+
+:Obs_Product_BEV_JUI_01_2025W29_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 888.0 .
+
+:Obs_Product_BEV_JUI_01_2025W29_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 1166.0 .
+
+:Obs_Product_BEV_JUI_01_2025W29_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 993.0 .
+
+:Obs_Product_BEV_JUI_01_2025W36_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 644.0 .
+
+:Obs_Product_BEV_JUI_01_2025W36_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 998.0 .
+
+:Obs_Product_BEV_JUI_01_2025W36_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_01 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 756.0 .
+
+:Obs_Product_BEV_JUI_02_2025W33_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_02 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 765.0 .
+
+:Obs_Product_BEV_JUI_02_2025W33_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_02 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 960.0 .
+
+:Obs_Product_BEV_JUI_02_2025W33_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_02 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 884.0 .
+
+:Obs_Product_BEV_JUI_02_2025W35_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 789.0 .
+
+:Obs_Product_BEV_JUI_02_2025W35_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 970.0 .
+
+:Obs_Product_BEV_JUI_02_2025W35_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 880.0 .
+
+:Obs_Product_BEV_JUI_03_2025W25_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 568.0 .
+
+:Obs_Product_BEV_JUI_03_2025W25_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 707.0 .
+
+:Obs_Product_BEV_JUI_03_2025W25_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 583.0 .
+
+:Obs_Product_BEV_JUI_03_2025W29_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 957.0 .
+
+:Obs_Product_BEV_JUI_03_2025W29_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 1099.0 .
+
+:Obs_Product_BEV_JUI_03_2025W29_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 1076.0 .
+
+:Obs_Product_BEV_JUI_03_2025W31_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 919.0 .
+
+:Obs_Product_BEV_JUI_03_2025W31_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1018.0 .
+
+:Obs_Product_BEV_JUI_03_2025W31_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :BEV_JUI_03 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1005.0 .
+
+:Obs_Product_HOU_DET_01_2025W25_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :HOU_DET_01 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 702.0 .
+
+:Obs_Product_HOU_DET_01_2025W25_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :HOU_DET_01 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 793.0 .
+
+:Obs_Product_HOU_DET_01_2025W25_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :HOU_DET_01 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 767.0 .
+
+:Obs_Product_HOU_DET_02_2025W24_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :HOU_DET_02 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 512.0 .
+
+:Obs_Product_HOU_DET_02_2025W24_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :HOU_DET_02 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 569.0 .
+
+:Obs_Product_HOU_DET_02_2025W24_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :HOU_DET_02 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 693.0 .
+
+:Obs_Product_HOU_DET_02_2025W27_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :HOU_DET_02 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 547.0 .
+
+:Obs_Product_HOU_DET_02_2025W27_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :HOU_DET_02 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 579.0 .
+
+:Obs_Product_HOU_DET_02_2025W27_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :HOU_DET_02 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 582.0 .
+
+:Obs_Product_PER_SHA_01_2025W27_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 1024.0 .
+
+:Obs_Product_PER_SHA_01_2025W27_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 1214.0 .
+
+:Obs_Product_PER_SHA_01_2025W27_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 1048.0 .
+
+:Obs_Product_PER_SHA_01_2025W33_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 574.0 .
+
+:Obs_Product_PER_SHA_01_2025W33_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 642.0 .
+
+:Obs_Product_PER_SHA_01_2025W33_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 722.0 .
+
+:Obs_Product_PER_SHA_01_2025W35_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 926.0 .
+
+:Obs_Product_PER_SHA_01_2025W35_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 1045.0 .
+
+:Obs_Product_PER_SHA_01_2025W35_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_01 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 1123.0 .
+
+:Obs_Product_PER_SHA_02_2025W25_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 777.0 .
+
+:Obs_Product_PER_SHA_02_2025W25_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 1153.0 .
+
+:Obs_Product_PER_SHA_02_2025W25_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-06-22"^^xsd:date ;
+    :periodStart "2025-06-16"^^xsd:date ;
+    :unit "units" ;
+    :value 894.0 .
+
+:Obs_Product_PER_SHA_02_2025W34_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 1487.0 .
+
+:Obs_Product_PER_SHA_02_2025W34_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 1532.0 .
+
+:Obs_Product_PER_SHA_02_2025W34_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 1580.0 .
+
+:Obs_Product_PER_SHA_02_2025W35_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 657.0 .
+
+:Obs_Product_PER_SHA_02_2025W35_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 897.0 .
+
+:Obs_Product_PER_SHA_02_2025W35_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_02 ;
+    :periodEnd "2025-08-31"^^xsd:date ;
+    :periodStart "2025-08-25"^^xsd:date ;
+    :unit "units" ;
+    :value 761.0 .
+
+:Obs_Product_PER_SHA_03_2025W27_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 825.0 .
+
+:Obs_Product_PER_SHA_03_2025W27_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 1177.0 .
+
+:Obs_Product_PER_SHA_03_2025W27_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-07-06"^^xsd:date ;
+    :periodStart "2025-06-30"^^xsd:date ;
+    :unit "units" ;
+    :value 966.0 .
+
+:Obs_Product_PER_SHA_03_2025W29_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 367.0 .
+
+:Obs_Product_PER_SHA_03_2025W29_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 578.0 .
+
+:Obs_Product_PER_SHA_03_2025W29_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-07-20"^^xsd:date ;
+    :periodStart "2025-07-14"^^xsd:date ;
+    :unit "units" ;
+    :value 424.0 .
+
+:Obs_Product_PER_SHA_03_2025W36_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 954.0 .
+
+:Obs_Product_PER_SHA_03_2025W36_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 1430.0 .
+
+:Obs_Product_PER_SHA_03_2025W36_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SHA_03 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 1088.0 .
+
+:Obs_Product_PER_SOA_02_2025W34_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SOA_02 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 548.0 .
+
+:Obs_Product_PER_SOA_02_2025W34_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SOA_02 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 836.0 .
+
+:Obs_Product_PER_SOA_02_2025W34_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SOA_02 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 640.0 .
+
+:Obs_Product_PER_SOA_03_2025W30_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 904.0 .
+
+:Obs_Product_PER_SOA_03_2025W30_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 1108.0 .
+
+:Obs_Product_PER_SOA_03_2025W30_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 1032.0 .
+
+:Obs_Product_PER_SOA_03_2025W33_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 592.0 .
+
+:Obs_Product_PER_SOA_03_2025W33_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 875.0 .
+
+:Obs_Product_PER_SOA_03_2025W33_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 693.0 .
+
+:Obs_Product_PER_SOA_03_2025W36_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 575.0 .
+
+:Obs_Product_PER_SOA_03_2025W36_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 723.0 .
+
+:Obs_Product_PER_SOA_03_2025W36_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :PER_SOA_03 ;
+    :periodEnd "2025-09-07"^^xsd:date ;
+    :periodStart "2025-09-01"^^xsd:date ;
+    :unit "units" ;
+    :value 595.0 .
+
+:Obs_Product_SNA_CHI_01_2025W24_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 2177.0 .
+
+:Obs_Product_SNA_CHI_01_2025W24_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 2488.0 .
+
+:Obs_Product_SNA_CHI_01_2025W24_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-06-15"^^xsd:date ;
+    :periodStart "2025-06-09"^^xsd:date ;
+    :unit "units" ;
+    :value 2470.0 .
+
+:Obs_Product_SNA_CHI_01_2025W26_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 794.0 .
+
+:Obs_Product_SNA_CHI_01_2025W26_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 1169.0 .
+
+:Obs_Product_SNA_CHI_01_2025W26_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 821.0 .
+
+:Obs_Product_SNA_CHI_01_2025W30_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 822.0 .
+
+:Obs_Product_SNA_CHI_01_2025W30_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 910.0 .
+
+:Obs_Product_SNA_CHI_01_2025W30_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_01 ;
+    :periodEnd "2025-07-27"^^xsd:date ;
+    :periodStart "2025-07-21"^^xsd:date ;
+    :unit "units" ;
+    :value 897.0 .
+
+:Obs_Product_SNA_CHI_02_2025W23_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 493.0 .
+
+:Obs_Product_SNA_CHI_02_2025W23_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 512.0 .
+
+:Obs_Product_SNA_CHI_02_2025W23_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-06-08"^^xsd:date ;
+    :periodStart "2025-06-02"^^xsd:date ;
+    :unit "units" ;
+    :value 558.0 .
+
+:Obs_Product_SNA_CHI_02_2025W31_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 850.0 .
+
+:Obs_Product_SNA_CHI_02_2025W31_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1054.0 .
+
+:Obs_Product_SNA_CHI_02_2025W31_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 946.0 .
+
+:Obs_Product_SNA_CHI_02_2025W33_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 942.0 .
+
+:Obs_Product_SNA_CHI_02_2025W33_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 986.0 .
+
+:Obs_Product_SNA_CHI_02_2025W33_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_02 ;
+    :periodEnd "2025-08-17"^^xsd:date ;
+    :periodStart "2025-08-11"^^xsd:date ;
+    :unit "units" ;
+    :value 976.0 .
+
+:Obs_Product_SNA_CHI_03_2025W31_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_03 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1158.0 .
+
+:Obs_Product_SNA_CHI_03_2025W31_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_03 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1400.0 .
+
+:Obs_Product_SNA_CHI_03_2025W31_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_03 ;
+    :periodEnd "2025-08-03"^^xsd:date ;
+    :periodStart "2025-07-28"^^xsd:date ;
+    :unit "units" ;
+    :value 1343.0 .
+
+:Obs_Product_SNA_CHI_03_2025W37_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_CHI_03 ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "units" ;
+    :value 861.0 .
+
+:Obs_Product_SNA_CHI_03_2025W37_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_CHI_03 ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "units" ;
+    :value 1022.0 .
+
+:Obs_Product_SNA_CHI_03_2025W37_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_CHI_03 ;
+    :periodEnd "2025-09-14"^^xsd:date ;
+    :periodStart "2025-09-08"^^xsd:date ;
+    :unit "units" ;
+    :value 992.0 .
+
+:Obs_Product_SNA_NUT_01_2025W28_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_NUT_01 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 1251.0 .
+
+:Obs_Product_SNA_NUT_01_2025W28_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_NUT_01 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 1652.0 .
+
+:Obs_Product_SNA_NUT_01_2025W28_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_NUT_01 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 1419.0 .
+
+:Obs_Product_SNA_NUT_02_2025W26_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_NUT_02 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 798.0 .
+
+:Obs_Product_SNA_NUT_02_2025W26_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_NUT_02 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 1029.0 .
+
+:Obs_Product_SNA_NUT_02_2025W26_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_NUT_02 ;
+    :periodEnd "2025-06-29"^^xsd:date ;
+    :periodStart "2025-06-23"^^xsd:date ;
+    :unit "units" ;
+    :value 838.0 .
+
+:Obs_Product_SNA_NUT_02_2025W32_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_NUT_02 ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "units" ;
+    :value 1470.0 .
+
+:Obs_Product_SNA_NUT_02_2025W32_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_NUT_02 ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "units" ;
+    :value 1860.0 .
+
+:Obs_Product_SNA_NUT_02_2025W32_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_NUT_02 ;
+    :periodEnd "2025-08-10"^^xsd:date ;
+    :periodStart "2025-08-04"^^xsd:date ;
+    :unit "units" ;
+    :value 1780.0 .
+
+:Obs_Product_SNA_NUT_03_2025W28_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_NUT_03 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 848.0 .
+
+:Obs_Product_SNA_NUT_03_2025W28_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_NUT_03 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 893.0 .
+
+:Obs_Product_SNA_NUT_03_2025W28_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_NUT_03 ;
+    :periodEnd "2025-07-13"^^xsd:date ;
+    :periodStart "2025-07-07"^^xsd:date ;
+    :unit "units" ;
+    :value 905.0 .
+
+:Obs_Product_SNA_NUT_03_2025W34_Deliveries a :Observation ;
+    :hasMetric :DeliveriesUnits ;
+    :observedFor :SNA_NUT_03 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 931.0 .
+
+:Obs_Product_SNA_NUT_03_2025W34_Production a :Observation ;
+    :hasMetric :ProductionUnits ;
+    :observedFor :SNA_NUT_03 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 1232.0 .
+
+:Obs_Product_SNA_NUT_03_2025W34_SalesOrders a :Observation ;
+    :hasMetric :SalesOrdersUnits ;
+    :observedFor :SNA_NUT_03 ;
+    :periodEnd "2025-08-24"^^xsd:date ;
+    :periodStart "2025-08-18"^^xsd:date ;
+    :unit "units" ;
+    :value 1005.0 .
+
+:hasMetric a owl:ObjectProperty ;
+    rdfs:domain :Observation ;
+    rdfs:range :Metric .
+
+:observedFor a owl:ObjectProperty .
+
+:periodEnd a owl:DatatypeProperty ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:date .
+
+:periodStart a owl:DatatypeProperty ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:date .
+
+:unit a owl:DatatypeProperty ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:string .
+
+:value a owl:DatatypeProperty ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:decimal .
+
+rdfs:label a owl:AnnotationProperty .
+
+:Metric a owl:Class .
+
+:DeliveriesUnits a :Metric .
+
+:ProductionUnits a :Metric .
+
+:SalesOrdersUnits a :Metric .
+
+:ShipmentValueUSD a :Metric .
+
+:ShipmentWeightKG a :Metric .
+
+:Observation a owl:Class .
+
